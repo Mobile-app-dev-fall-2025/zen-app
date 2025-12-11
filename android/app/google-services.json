@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552492559504",
+    "project_id": "zen-mobile-project",
+    "storage_bucket": "zen-mobile-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552492559504:android:011779bada37081485bc15",
+        "android_client_info": {
+          "package_name": "com.example.zen_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATlar_E2SWPGCg2Z4a4wxBuSxmqvzhxjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
