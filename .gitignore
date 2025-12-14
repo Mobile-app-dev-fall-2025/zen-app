@@ -1,0 +1,13 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.packages
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
